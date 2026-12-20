@@ -21,6 +21,8 @@
 
 - [데이터 분석 패키지 설치 안내](https://github.com/KimPandas/ok/blob/main/md/install.md)
 
+- [구글 코랩 가이드](https://melodious-swamp-2f3.notion.site/1a7354f4bea18088bfe9d0551b4de19b)
+
 ---
 
 ## 📚 파이썬으로 빅데이터 다루기 체험
