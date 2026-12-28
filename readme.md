@@ -62,11 +62,12 @@
 
 * 코드 실행 🔗 [링크](https://github.com/KimPandas/ok/blob/main/md/mre1.md)
 
+* 공식 문서 활용 🔗 [링크](https://github.com/KimPandas/ok/blob/main/md/doc1.md)
+
 * 생성형 AI를 통한 문제 해결
   * [문제 확인](https://github.com/KimPandas/ok/blob/main/md/question.md)
   * [해결 방법](https://github.com/KimPandas/ok/blob/main/md/sol1.md)
   
-* 공식 문서 활용 🔗 [링크](https://github.com/KimPandas/ok/blob/main/md/doc1.md)
 
 ---
 
