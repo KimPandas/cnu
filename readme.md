@@ -42,9 +42,9 @@
 - 본 강의를 수강하시는 분들에 한합니다. (수강생이 아닌 분들이 사용할 경우 불이익이 있을 수 있습니다.)
 
 - 모바일 신청: 스마트폰으로 등록하실 분들은 아래 QR코드를 스캔해 주세요.
- 
 
-<img src=https://i.postimg.cc/Sj03MPPF/2k8z-B.jpg, width=200>
+  
+  <img src=https://i.postimg.cc/Sj03MPPF/2k8z-B.jpg, width=200>
 
 ---
 ## 📊 시각화
