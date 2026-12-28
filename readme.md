@@ -32,14 +32,15 @@
 
 * 🔗 [실습 자료 링크](https://colab.research.google.com/github/KimPandas/ss/blob/main/ex/01_%ED%8C%90%EB%8B%A4%EC%8A%A4%EB%A1%9C_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EB%8B%A4%EB%A3%A8%EA%B8%B0_%EC%B2%B4%ED%97%98(%EC%97%B0%EC%8A%B5).ipynb)
 
+
 ---
 ## 📚 기초 파이썬 강의 수강 신청 안내
-
-- [기초 파이썬 수강 신청 가이드](https://github.com/KimPandas/ok/blob/main/md/class.md)
   
 - 수강 혜택: 전액 지원 쿠폰을 통해 무료로 등록 가능합니다.
   
 - 본 강의를 수강하시는 분들에 한합니다. (수강생이 아닌 분들이 사용할 경우 불이익이 있을 수 있습니다.)
+
+- [기초 파이썬 수강 신청 가이드](https://github.com/KimPandas/ok/blob/main/md/class.md)
 
 ---
 ## 📊 시각화
